@@ -240,15 +240,17 @@
     "qs": "6.16.1",
     "fast-uri": "3.1.9",
     "ip-address": "10.7.4",
-    "hono": "4.13.13",
+    "hono": "4.13.16",
     "@modelcontextprotocol/sdk": "$@modelcontextprotocol/sdk",
     "proxy-addr": "2.0.8",
     "body-parser": "2.4.0",
     "undici": "8.12.4",
     "zod": "4.6.7",
-    "glob": "14.0.4",
-    "minimatch": "11.0.5",
-    "@hono/node-server": "2.1.6"
+    "glob": "14.0.6",
+    "minimatch": "11.0.8",
+    "@hono/node-server": "2.1.6",
+    "tar": "8.0.2",
+    "cross-spawn": "7.1.1"
   },
   "bin": {
     "camofox-browser": "./bin/camofox-browser.js",
